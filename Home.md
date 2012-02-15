@@ -1,2 +1,3 @@
-see Installation page
-and Run Options page
+see [[Installation]] page
+
+and [[Run Options]] page
