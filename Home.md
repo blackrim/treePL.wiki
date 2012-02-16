@@ -1,3 +1,5 @@
 see [[Installation]] page
 
-and [[Run Options]] page
+, [[Quick Run]] page
+
+, and the more detailed [[Run Options]] page
