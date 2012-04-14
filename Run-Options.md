@@ -30,3 +30,7 @@ On to the list of options
     cvstart = number [set where you want to start cross validation, default = 1000]
     cvstop = number [set where you want to stop cross validation, default = 0.1]
     nthreads = integer [number of threads]
+    cviter = number [the number of cross validation total optimization iterations, default = 2]
+    pliter = number [the number of penalized likelihood total optimization iterations, default = 2]
+    cvsimaniter = number [the number of cross validation simulated annealing iterations, default = 5000]
+    plsimaniter = number [the number of penalized likelihood simulated annealing iterations, default = 5000]
