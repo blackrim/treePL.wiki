@@ -24,3 +24,7 @@ On to the list of options
     opt = integer [set the gradient based optimizer]
     optad = integer [set the autodiff based optimizer]
     optcvad = integer [set the autodiff cross validation based optimizer]
+    cv [designate that you want to do a cross validation analysis]
+    randomcv [designate that you want to do random sampled cross validation]
+    cvoutfile = filename [designate where you want the cross validation results to be printed]
+    nthreads = integer [number of threads]
