@@ -26,5 +26,7 @@ On to the list of options
     optcvad = integer [set the autodiff cross validation based optimizer]
     cv [designate that you want to do a cross validation analysis]
     randomcv [designate that you want to do random sampled cross validation]
-    cvoutfile = filename [designate where you want the cross validation results to be printed]
+    cvoutfile = filename [designate where you want the cross validation results to be printed, default = cv.out]
+    cvstart = number [set where you want to start cross validation, default = 1000]
+    cvstop = number [set where you want to stop cross validation, default = 0.1]
     nthreads = integer [number of threads]
