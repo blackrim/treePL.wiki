@@ -4,18 +4,23 @@ There are a number of simple and more complex options to run datasets through tr
 
 This list is in the format
 
-    optionname
+    optionname [description]
 
 or 
 
-    optionname = someparameter
+    optionname = someparameter [description]
 
-treefile = intree.tre
-smooth = 100
-numsites = 8502
-mrca = EUDICOT Papaver_nudicaule Lonicera_etrusca
-min = EUDICOT 123
-max = EUDICOT 140
-outfile = intree.dated.tre
-thorough
-prime
+On to the list of options
+
+    treefile = filename [the name of the file with the newick tree to transform]
+    smooth = integer [the smoothing value]
+    numsites = integer [the number of sites in the alignment that created the tree]
+    mrca = mrcaname mrcataxa1 mrcataxa2 [MRCA that will be used for calibrations]
+    min = mrcaname date [minimum calibration with mrca name and date]
+    max = mrcaname date [maximum calibration with mrca name and date]
+    outfile = filename [the file that the transformed tree will be written to]
+    thorough [designate that you want a thorough analysis]
+    prime [designate that you want to determine the best optimization parameters]
+    opt = integer [set the gradient based optimizer]
+    optad = integer [set the autodiff based optimizer]
+    optcvad = integer [set the autodiff cross validation based optimizer]
