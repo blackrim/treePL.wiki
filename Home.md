@@ -6,7 +6,7 @@ see [[Installation]] page
 
 For information on the theory behind these methods please see 
 
-* Smith and Omeara in prep. 
+* Smith and Omeara. submitted. Divergence time estimation using penalized likelihood for large phylogenies. Bioinformatics 
 
 and 
 
