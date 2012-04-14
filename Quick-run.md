@@ -36,3 +36,23 @@ For `prime`, you would only run this once and it will test different optimizatio
     prime
 
 You will want to comment this out after running once.
+
+To run cross validation, you should add
+
+    cv
+
+to the configuration file. You can also add
+
+    randomcv
+
+to run it with the RSRCV cross validation. The output will be in cv.out or a different file if you designate 
+    
+    cvoutfile = filename
+
+in the configuration file. treePL will use the best chisq for the final smoothing, but you should probably replicate and check the stability of results. Then you can choose the best smoothing. 
+
+To run with multiple threads set
+
+    nthreads = number
+
+.
