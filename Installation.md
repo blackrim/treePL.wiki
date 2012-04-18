@@ -5,7 +5,7 @@ treePL uses the standard GNU installion system. So you can grab the code either 
 `./configure` then `make` then `sudo make install`
 
 # Dependencies
-These should be relatively easy to install, but depending on systems, it can be hard.
+These should be relatively easy to install, but difficulty depends on the system. It has been successfully installed on a number of linux distributions and MacOSX 10.6 and 10.7.
 ## NLopt
 treePL uses [NLopt] (http://ab-initio.mit.edu/wiki/index.php/NLopt) in addition to some simulated annealing code. The code for this is included in the deps directory. To install this you can run `./configure` and then `make` and `sudo make install`.
 
