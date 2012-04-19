@@ -1,7 +1,9 @@
 # Installation
 First, install the dependencies (see below), then proceed.
 
-treePL uses the standard GNU installion system. So you can grab the code either in the archive or with git clone and cd into the src directory and run 
+treePL uses the standard GNU installion system. You can get the source if you have git installed on your system (an easy install for all platforms) by typing `git clone git://github.com/blackrim/treePL.git`. If you don't have git and don't want it you can go [here] (https://github.com/blackrim/treePL/downloads) and click on Download as tar or Download as tar.gz. Then unarchive and you should be off. 
+
+So you can grab the code either in the archive or with git clone and cd into the src directory and run 
 `./configure` then `make` then `sudo make install`
 
 # Dependencies
@@ -11,3 +13,6 @@ treePL uses [NLopt] (http://ab-initio.mit.edu/wiki/index.php/NLopt) in addition 
 
 ## adolc
 In order to work around some of the issues around gradients and barriers, in addition to analytic gradient calculations, treePL uses rad auto diff sources and adolc. Both are used because rad cannot be used with openmp (yet). If you don't have adolc, treePL will still install but it maybe be less efficient in cross validation. To install adolc you can use the directory provided with the distribution in the `deps` directory. After unpacking, if using gcc you can run `autoreconf -fi`. If you are on a Mac, you need to do `export LIBS=-lgomp`. Then for Linux and Mac, `./configure --with-openmp-flag=-fopenmp --prefix=/usr` and then `make` and `sudo make install`. **It is very important that adolc is compiled with the openmp flag because that is the reason for using it with treePL.**
+
+#Updates
+If you have cloned treePL, you can update the code with git pull. It should pull the most recent version and then you would just `./configure` then `make` then `sudo make install` to install the updated treePL.
