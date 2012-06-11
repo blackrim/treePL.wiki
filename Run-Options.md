@@ -34,3 +34,4 @@ On to the list of options
     pliter = number [the number of penalized likelihood total optimization iterations, default = 2]
     cvsimaniter = number [the number of cross validation simulated annealing iterations, default = 5000]
     plsimaniter = number [the number of penalized likelihood simulated annealing iterations, default = 5000]
+    log_pen = rate penalty will use log instead of additive function
