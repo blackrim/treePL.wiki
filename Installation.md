@@ -79,5 +79,14 @@ Lastly, install adol-c using the modified formula:
 
 `brew install --use-gcc adol-c`
 
+Now follow the guidelines to install treePL from the src directory shipped from gitHUB
+```
+cd /path/to/treePL
+cd src
+./configure
+make
+sudo make install
+```
+
 #Updates
 If you have cloned treePL, you can update the code with git pull. It should pull the most recent version and then you would just `./configure` then `make` then `sudo make install` to install the updated treePL.
