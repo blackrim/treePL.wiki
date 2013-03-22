@@ -33,6 +33,7 @@ Install some dependencies:
 ```
 brew install --use-gcc automake
 brew install --use-gcc autoconf
+brew install --use-gcc libtool
 brew install --use-gcc nlopt
 ```
 
