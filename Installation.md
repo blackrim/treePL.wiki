@@ -58,6 +58,9 @@ class AdolC < Formula
   # realpath is used in configure to find colpack
   depends_on 'aardvark_shell_utils' => :build
   depends_on 'colpack'
+  depends_on 'autoconf'
+  depends_on 'libtool'
+  depends_on 'automake'
 
   def install
     # Configure may get automatically regenerated.  So patch configure.ac also.
