@@ -48,6 +48,8 @@ Now you can follow the instructions for the adol-c. Basically,
 ```
 cd /path/to/treePL
 cd deps
+tar -xvzf adol-c_git_saved.tar.gz
+cd adol-c
 autoreconf -fi
 export CC=gcc-4.7
 export CXX=g++-4.7
