@@ -40,14 +40,34 @@ brew install --use-gcc nlopt
 Now you have to install the gcc that Mac is missing.
 
 ```
+brew tap homebrew/versions
 brew install gcc47
 ```
 
-Now follow the guidelines to install treePL from the src directory shipped from gitHUB
+Now you can follow the instructions for the adol-c. Basically, 
+```
+cd /path/to/treePL
+cd deps
+autoreconf -fi
+export CC=gcc-4.7
+export CXX=g++-4.7
+./configure --with-openmp-flag=-fopenmp --prefix=/usr
+make
+sudo make install
+```
+
+Now follow the guidelines to install treePL from the src directory shipped from gitHUB BUT with the new gcc
 ```
 cd /path/to/treePL
 cd src
 ./configure
+```
+
+Before doing `make`, you should open the makefile and change the `CC:= gcc` to `CC := gcc-4.7` and `CP := g++` to `CP := g++-4.7`
+
+Then you can do 
+
+```
 make
 sudo make install
 ```
