@@ -13,7 +13,7 @@ or
 On to the list of options
 
     treefile = filename [the name of the file with the newick tree to transform]
-    smooth = numeric [the smoothing value]
+    smooth = number [the smoothing value]
     numsites = integer [the number of sites in the alignment that created the tree]
     mrca = mrcaname mrcataxa1 mrcataxa2 [MRCA that will be used for calibrations]
     min = mrcaname date [minimum calibration with mrca name and date]
