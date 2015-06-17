@@ -23,7 +23,7 @@ Install command_line_tools from Xcode (https://developer.apple.com/xcode/)
 
 Install HomeBrew using Terminal:
 
-`ruby <(curl -fsSkL raw.github.com/mxcl/homebrew/go)`
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 Set up env variable to force 'brew' to build from source. Could be useful to add the line below to ~/.bashrc or ~/.bash_profile
 
