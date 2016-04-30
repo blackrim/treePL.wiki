@@ -18,6 +18,37 @@ In order to work around some of the issues around gradients and barriers, in add
 To install adolc you can use the directory provided with the distribution in the `deps` directory. After unpacking, if using gcc you can run `autoreconf -fi`. Then for Linux, `sudo ./configure --with-openmp-flag=-fopenmp --prefix=/usr` and then `make` and `sudo make install`. **It is very important that adolc is compiled with the openmp flag because that is the reason for using it with treePL.** It may be important to expand your LD_LIBRARY_PATH environmental variable if you get a shared library error after compilation. For my computer, I add `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib64` to the bottom of my ~/.bashrc file.
 
 ### mac
+
+This has been tested on OS X 10.9.5 and 10.11.4.
+
+First install [Homebrew](https://brew.sh/). Follow the instructions on that site as installing random software with `sudo` via publicly-editable wikis is a security risk. 
+
+treePL depends on ADOL-C which requires openMP for parallelization. However, Apple's `clang` does not support OMP yet, so we need to install `gcc`. This should already be compiled for you by Homebrew's maintainers if you have a recent version of OS X (Mavericks and above). Otherwise it might take a while as you build all of gcc from scratch.
+
+```
+brew install gcc
+```
+
+Then install treePL. Homebrew should automatically install the dependencies it needs.
+
+```
+brew tap jonchang/biology
+brew install treepl
+```
+
+You can ensure that it works properly on your system by running the provided tests:
+
+```
+brew test -v treepl
+```
+
+This will run all of the files in the `examples/` directory and you should be able to see treePL working its magic.
+
+Jon Eastman's older instructions follow...
+
+------
+
+
 If you are on a Mac, the instructions use to be simpler but something has gone horribly askew. Jonathan Eastman has generously worked through the solution and it involves using [homebrew] (http://mxcl.github.com/homebrew/). This is edited from his post in the [issues] (https://github.com/blackrim/treePL/issues/2). This was successful with OS 10.8.1. 
 Install command_line_tools from Xcode (https://developer.apple.com/xcode/)
 
