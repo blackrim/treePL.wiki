@@ -21,7 +21,7 @@ To install adolc you can use the directory provided with the distribution in the
 
 This has been tested on OS X 10.9.5 and 10.11.4.
 
-First install [Homebrew](https://brew.sh/). Follow the instructions on that site as installing random software with `sudo` via publicly-editable wikis is a security risk. 
+First install [Homebrew](http://brew.sh/). Follow the instructions on that site as installing random software with `sudo` via publicly-editable wikis is a security risk. 
 
 treePL depends on ADOL-C which requires openMP for parallelization. However, Apple's `clang` does not support OMP yet, so we need to install `gcc`. This should already be compiled for you by Homebrew's maintainers if you have a recent version of OS X (Mavericks and above). Otherwise it might take a while as you build all of gcc from scratch.
 
