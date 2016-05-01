@@ -33,7 +33,7 @@ Then install treePL. Homebrew should automatically install the dependencies it n
 
 ```
 brew tap jonchang/biology
-brew install treepl
+brew install -v --HEAD treepl
 ```
 
 You can ensure that it works properly on your system by running the provided tests:
@@ -42,7 +42,7 @@ You can ensure that it works properly on your system by running the provided tes
 brew test -v treepl
 ```
 
-This will run all of the files in the `examples/` directory and you should be able to see treePL working its magic.
+This will run all of the files in the `examples/` directory and you should be able to see treePL working its magic. Note that Homebrew will automatically stop tests after they have run a while; this is not an error as long as you can see treePL working.
 
 Jon Eastman's older instructions follow...
 
