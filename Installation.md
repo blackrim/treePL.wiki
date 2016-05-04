@@ -17,6 +17,19 @@ In order to work around some of the issues around gradients and barriers, in add
 ### linux
 To install adolc you can use the directory provided with the distribution in the `deps` directory. After unpacking, if using gcc you can run `autoreconf -fi`. Then for Linux, `sudo ./configure --with-openmp-flag=-fopenmp --prefix=/usr` and then `make` and `sudo make install`. **It is very important that adolc is compiled with the openmp flag because that is the reason for using it with treePL.** It may be important to expand your LD_LIBRARY_PATH environmental variable if you get a shared library error after compilation. For my computer, I add `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib64` to the bottom of my ~/.bashrc file.
 
+### linux (alternative with linuxbrew)
+
+The mac instructions also work on linux with [linuxbrew](http://linuxbrew.sh/). Once you have linuxbrew up and running, you can install treePL easily. For example, on CentOS, you would run:
+
+```
+sudo yum install autoconf automake libtool patch nlopt nlopt-devel
+brew tap jonchang/biology
+brew install -v --HEAD --ignore-dependencies
+```
+
+Linuxbrew will automatically pick up the system install of NLopt so `--ignore-dependencies` can be used to avoid recompiling everything under the sun.
+
+
 ### mac
 
 This has been tested on OS X 10.9.5 and 10.11.4.
