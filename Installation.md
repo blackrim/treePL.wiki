@@ -24,7 +24,7 @@ The mac instructions also work on linux with [linuxbrew](http://linuxbrew.sh/). 
 ```
 sudo yum install autoconf automake libtool patch nlopt nlopt-devel
 brew tap jonchang/biology
-brew install -v --HEAD --ignore-dependencies
+brew install -v --ignore-dependencies treepl
 ```
 
 Linuxbrew will automatically pick up the system install of NLopt so `--ignore-dependencies` can be used to avoid recompiling everything under the sun.
@@ -46,7 +46,7 @@ Then install treePL. Homebrew should automatically install the dependencies it n
 
 ```
 brew tap jonchang/biology
-brew install -v --HEAD treepl
+brew install -v treepl
 ```
 
 You can ensure that it works properly on your system by running the provided tests:
