@@ -1,8 +1,8 @@
 see [[Installation]] page
 
-, [[Quick Run]] page
+[[Quick Run]] page
 
-, and the more detailed [[Run Options]] page
+and the more detailed [[Run Options]] page
 
 For information on the theory behind these methods please see 
 
