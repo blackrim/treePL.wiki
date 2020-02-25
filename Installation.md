@@ -2,6 +2,8 @@
 
 Compiling treePL from source can be tricky and difficult. The [Brewsci](https://github.com/brewsci/) project provides binary downloads of treePL for both macOS and Linux.
 
+Rutger Vos has kindly worked on a docker install for TreePL [https://github.com/naturalis/docker-treepl] (https://github.com/naturalis/docker-treepl)
+
 ## macOS
 
 First [install Homebrew](https://brew.sh/).
